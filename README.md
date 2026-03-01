@@ -20,12 +20,24 @@ Instructions to play:
 Game Link:
 http://www.khushicomputer.org/portfolio/project/ixpop/index.html
 
-Game Shortcuts:
-PC/Laptop:
-Spacebar : To launch ball
-Esc : To reset game
+### New physics & controls (2026 update)
++ Constant gravity and a random wind vector now act on every shot. Wind is
+  *two‑dimensional* (it can blow up/down/left/right) and changes every time
+  you fire; the arrow next to the wind speed gives the direction.
++ The velocity/inclination input fields and the launch/reset buttons have been
+  removed – you now aim simply by clicking or tapping in the play box. The
+  distance from the cannon determines the shot speed.
++ A short trajectory preview is shown while you move the pointer; it stops
+  after a few hundred frames so you don’t get a full‑length arc.
++ Collision detection has been improved to use circle‑radius math, which
+  prevents the ball from “skipping” through the bubble at high speeds.
+
+Game behaviour:
++ After each shot (hit or miss) the game automatically resets with a new
+  bubble and a new wind vector. You can also press **Esc** at any time to
+  manually reset.
 
 PC/Laptop/Mobile:
-Click on the active game area to launch the ball.
-
+Click/tap inside the box to aim & launch; move the pointer/finger to see a
+brief prediction arc.
 Designed and Developed by Mr. Aman Bhaskar <amanbh2@gmail.com>
